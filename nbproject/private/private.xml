@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/Model/Admin.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/Model/Guest.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/Model/Booking.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/Model/Resepsionis.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/Model/RoomType.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/Controller/Koneksi.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/Controller/LoginControll.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/HistoryAdm.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/Controller/AdminControll.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/hotellagi/HotelLagi.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/CheckinRcp.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/Model/Akun.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/Palette/RoundedPanel.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/Controller/ResepsionisController.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/HistoryRcp.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/MainDashboardRcp.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/BookingRcp2.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/OnboardingScreen.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/Login.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/AccountManage.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/SignUp.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/CheckoutRcp.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/BookingUsr.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/DashboardRcp.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/HistoryUsr.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/MainDashboardAdm.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/BookingRcp.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/MainUser.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/RoomUsr.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/Model/Room.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/DashboardAdm.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/Controller/RoomController.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/Controller/GuestBookingControll.java</file>
+            <file>file:/C:/SEMESTER_4/PBO/HotelLagi/src/View/RoomManagement.java</file>
+        </group>
+    </open-files>
+</project-private>
